@@ -9,6 +9,7 @@
     ./modules/system/packages.nix
     ./modules/system/fonts.nix
     ./modules/system/locale.nix
+    ./modules/system/steam.nix
   ];
 
   boot.loader.grub = {
@@ -25,5 +26,7 @@
   system.stateVersion = "26.05";
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
+
+  nixpkgs.config.allowUnfree = true;
 
 }

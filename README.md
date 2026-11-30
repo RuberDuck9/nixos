@@ -47,6 +47,8 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │       │   └── themes
 │       ├── dunst
 │       │   └── dunstrc
+│       ├── easyeffects
+│       │   └── hd600_vshape.txt
 │       ├── fastfetch
 │       │   └── config.jsonc
 │       ├── htop
@@ -138,11 +140,12 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │       │   ├── display-manager.nix
 │       │   ├── input.nix
 │       │   └── power.nix
+│       ├── steam.nix
 │       └── users
 │           ├── default.nix
 │           ├── guest.nix
 │           └── luke.nix
 └── readme_template.md
 
-35 directories, 73 files
+36 directories, 75 files
 ```

@@ -4,6 +4,7 @@
     ./audio.nix
     ./display-manager.nix
     ./power.nix
+    ./input.nix
   ];
 
 }

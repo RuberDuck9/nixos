@@ -19,7 +19,7 @@
     gthumb
 
     # Browers
-    librewolf ungoogled-chromium
+    librewolf ungoogled-chromium brave-origin
 
     # File tools
     thunar nemo yazi
