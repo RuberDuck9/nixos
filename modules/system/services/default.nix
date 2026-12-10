@@ -5,6 +5,7 @@
     ./display-manager.nix
     ./power.nix
     ./input.nix
+    ./appimage.nix
   ];
 
 }

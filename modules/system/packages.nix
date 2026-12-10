@@ -2,29 +2,29 @@
 
   environment.systemPackages = with pkgs; [
 
-    # System Utils
+    # system utils
     vim nano git wget curl zip unzip e2fsprogs
 
-    # Terminals and terminal utils
+    # terminals and terminal utils
     kitty
     htop btop glances 
 
-    # Media playback
+    # media playback
     mpv vlc feishin yt-dlp deno
 
-    # Audio tools
+    # audio tools
     pavucontrol ffmpeg
 
-    # Image Viewers
+    # image viewers
     gthumb
 
-    # Browers
-    librewolf ungoogled-chromium brave-origin
+    # browers
+    brave-origin
 
-    # File tools
+    # file tools
     thunar nemo yazi
 
-    # Terminal utils
+    # terminal utils
     fastfetch tree
 
   ];

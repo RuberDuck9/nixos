@@ -2,39 +2,55 @@
 
   home.packages = (with pkgs; [
 
-    # Terminal
-    starship
+    # terminal
+    alacritty starship
 
-    # Recording
+    # recording
     obs-studio grim slurp satty
 
     # CAD
     kicad freecad 
 
-    # Security
+    # security
     keepassxc kdePackages.kleopatra ghidra
 
-    # Communication
+    # communication
     vesktop signal-desktop element-desktop thunderbird
 
-    # Games
+    # games
     prismlauncher kdePackages.kigo 
 
     # Learning
+
+    # office 
     anki libreoffice
 
     # Theming
     gowall
 
-    # Misc
-    cava pipes asciiquarium onefetch spotiflac
+    # misc
+    cava pipes asciiquarium onefetch 
 
+    # media archival
+    spotiflac discordchatexporter-desktop
+
+    # bar
     wayle pasystray
 
+  # custom flakes
   ]) ++ [
 
     inputs.subminer-flake.packages.${pkgs.stdenv.hostPlatform.system}.subminer
 
   ];
+
+  programs.librewolf = {
+    enable = true;
+    languagePacks = [ "ja" ];
+    settings = {
+      "intl.locale.requested" = "ja";
+      "intl.accept_langues" = "ja,en-US,en";
+    };
+  };
 
 }

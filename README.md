@@ -135,6 +135,7 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │       │   └── wireguard.nix
 │       ├── packages.nix
 │       ├── services
+│       │   ├── appimage.nix
 │       │   ├── audio.nix
 │       │   ├── default.nix
 │       │   ├── display-manager.nix
@@ -147,5 +148,5 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │           └── luke.nix
 └── readme_template.md
 
-36 directories, 75 files
+36 directories, 76 files
 ```
