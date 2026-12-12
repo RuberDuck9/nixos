@@ -65,11 +65,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797106612,
-        "narHash": "sha256-Mgh7kNIaGDndgbxCaMQcN2AcIas60bYRf8h7p9EGDp0=",
+        "lastModified": 1797109015,
+        "narHash": "sha256-85RuPILeaDcRiBY1tgnnNoBsEpkVOEDmOyZJydWhDmc=",
         "owner": "RuberDuck9",
         "repo": "subminer-flake",
-        "rev": "1bcb4a5a975916f23679d8c51aacc6470ebb463e",
+        "rev": "dc21dc069e126884c0dab010bbb3d4fa89717ee9",
         "type": "github"
       },
       "original": {
