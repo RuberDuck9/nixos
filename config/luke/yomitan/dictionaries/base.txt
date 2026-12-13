@@ -1,0 +1,5 @@
+For these dictionaries, use the feature in yomitan to download them.
+
+- Jitendex
+- Kanjidic
+- JPDBv2
