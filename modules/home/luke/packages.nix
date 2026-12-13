@@ -20,16 +20,17 @@
     # games
     prismlauncher kdePackages.kigo 
 
-    # Learning
+    # learning
+    anki
 
     # office 
-    anki libreoffice
+    libreoffice
 
     # Theming
     gowall
 
     # misc
-    cava pipes asciiquarium onefetch 
+    cava pipes asciiquarium onefetch qdirstat 
 
     # media archival
     spotiflac discordchatexporter-desktop

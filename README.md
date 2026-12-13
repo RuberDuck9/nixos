@@ -95,8 +95,22 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │       │   ├── config
 │       │   ├── modules
 │       │   └── style.css
-│       └── wofi
-│           └── style.css
+│       ├── wofi
+│       │   └── style.css
+│       └── yomitan
+│           └── dictionaries
+│               ├── base.txt
+│               ├── frequency
+│               │   ├── jiten_freq_Anime.zip
+│               │   ├── jiten_freq_Novel.zip
+│               │   ├── jiten_freq_YouTube.zip
+│               │   └── jiten_freq_global.zip
+│               ├── grammar
+│               │   ├── [Grammar] Bunpro.zip
+│               │   ├── [Grammar] Dictionary of Japanese Grammar 日本語文法辞典 (Recommended).zip
+│               │   └── [Grammar] Handbook of Japanese Grammar.zip
+│               └── pitch
+│                   └── [Pitch] アクセント辞典v2.zip
 ├── configuration.nix
 ├── flake.lock
 ├── flake.nix
@@ -148,5 +162,5 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │           └── luke.nix
 └── readme_template.md
 
-36 directories, 76 files
+41 directories, 85 files
 ```
