@@ -126,6 +126,7 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │   │       ├── dev
 │   │       │   ├── default.nix
 │   │       │   ├── git.nix
+│   │       │   ├── llm.nix
 │   │       │   └── nvim.nix
 │   │       ├── input.nix
 │   │       ├── packages.nix
@@ -162,5 +163,5 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │           └── luke.nix
 └── readme_template.md
 
-41 directories, 85 files
+41 directories, 86 files
 ```
