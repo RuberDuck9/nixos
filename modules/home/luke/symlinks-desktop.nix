@@ -10,7 +10,7 @@
     fastfetch = "fastfetch";
     "FreeCAD/FreeCAD.conf" = "FreeCAD/FreeCAD.conf";
     htop = "htop";
-    hypr = "hypr";
+    hypr = "hypr-desktop";
     kitty = "kitty";
     "starship.toml" = "starship/starship.toml";
     "obs-studio/themes" = "obs-studio/themes";

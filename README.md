@@ -66,6 +66,34 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │       │   │   └── rules.lua
 │       │   ├── hyprland.lua
 │       │   └── hyprlock.conf
+│       ├── hypr-desktop
+│       │   ├── hypridle.conf
+│       │   ├── hyprland
+│       │   │   ├── animations.lua
+│       │   │   ├── autostart.lua
+│       │   │   ├── env.lua
+│       │   │   ├── general.lua
+│       │   │   ├── input.lua
+│       │   │   ├── keybinds.lua
+│       │   │   ├── monitors.lua
+│       │   │   ├── permissions.lua
+│       │   │   └── rules.lua
+│       │   ├── hyprland.lua
+│       │   └── hyprlock.conf
+│       ├── hypr-laptop
+│       │   ├── hypridle.conf
+│       │   ├── hyprland
+│       │   │   ├── animations.lua
+│       │   │   ├── autostart.lua
+│       │   │   ├── env.lua
+│       │   │   ├── general.lua
+│       │   │   ├── input.lua
+│       │   │   ├── keybinds.lua
+│       │   │   ├── monitors.lua
+│       │   │   ├── permissions.lua
+│       │   │   └── rules.lua
+│       │   ├── hyprland.lua
+│       │   └── hyprlock.conf
 │       ├── kitty
 │       │   ├── catppuccin_macchiato.conf
 │       │   ├── kitty.conf
@@ -132,7 +160,8 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │   │       ├── shell
 │   │       │   ├── bash.nix
 │   │       │   └── default.nix
-│   │       └── symlinks.nix
+│   │       ├── symlinks-desktop.nix
+│   │       └── symlinks-laptop.nix
 │   └── system
 │       ├── display
 │       │   ├── default.nix
@@ -162,5 +191,5 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │           └── luke.nix
 └── readme_template.md
 
-40 directories, 86 files
+44 directories, 111 files
 ```

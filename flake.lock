@@ -120,11 +120,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797109015,
-        "narHash": "sha256-85RuPILeaDcRiBY1tgnnNoBsEpkVOEDmOyZJydWhDmc=",
+        "lastModified": 1798059537,
+        "narHash": "sha256-sa3xrxKK0FINOlF6y+V9OQEWuGcIzf0P7Fo3yJF7IVI=",
         "ref": "refs/heads/main",
-        "rev": "dc21dc069e126884c0dab010bbb3d4fa89717ee9",
-        "revCount": 11,
+        "rev": "a1c548aac5b85d57e458427867d9fde7199983b6",
+        "revCount": 12,
         "type": "git",
         "url": "ssh://git@github.com/RuberDuck9/subminer-flake"
       },
