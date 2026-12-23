@@ -21,7 +21,6 @@
     prismlauncher kdePackages.kigo 
 
     # learning
-    anki
 
     # office 
     libreoffice
@@ -30,7 +29,7 @@
     gowall
 
     # misc
-    cava pipes asciiquarium onefetch qdirstat 
+    cava pipes asciiquarium onefetch qdirstat qbittorrent 
 
     # media archival
     spotiflac discordchatexporter-desktop
@@ -42,6 +41,7 @@
   ]) ++ [
 
     inputs.subminer-flake.packages.${pkgs.stdenv.hostPlatform.system}.subminer
+    inputs.anki-fork-flake.packages.${pkgs.stdenv.hostPlatform.system}.anki-fork
 
   ];
 

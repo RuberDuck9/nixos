@@ -13,7 +13,8 @@
     };
 
     # custom derivations
-    subminer-flake.url = "github:RuberDuck9/subminer-flake";
+    subminer-flake.url = "git+ssh://git@github.com/RuberDuck9/subminer-flake";
+    anki-fork-flake.url = "git+ssh://git@github.com/RuberDuck9/anki?lfs=1";
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, ... }: {

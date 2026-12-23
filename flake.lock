@@ -1,5 +1,26 @@
 {
   "nodes": {
+    "anki-fork-flake": {
+      "inputs": {
+        "local-audio": "local-audio",
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1798058599,
+        "lfs": true,
+        "narHash": "sha256-b5JKYYrNU/BSEmiZvqWM+2WSvTjBUhtPN4YjLfTbYsw=",
+        "ref": "refs/heads/main",
+        "rev": "2ec06fb6174d12fe1baeadabeade6b904ec23567",
+        "revCount": 6,
+        "type": "git",
+        "url": "ssh://git@github.com/RuberDuck9/anki"
+      },
+      "original": {
+        "lfs": true,
+        "type": "git",
+        "url": "ssh://git@github.com/RuberDuck9/anki"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -21,13 +42,46 @@
         "type": "github"
       }
     },
+    "local-audio": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1788922373,
+        "narHash": "sha256-iXEIkEzrI+uFn8jmW4sbr8Ps1ZD3kQ4Uq+glcDu2xgo=",
+        "owner": "yomidevs",
+        "repo": "local-audio-yomichan",
+        "rev": "649fb927751a76078348cf90b22e5382cb8bc24e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yomidevs",
+        "repo": "local-audio-yomichan",
+        "rev": "649fb927751a76078348cf90b22e5382cb8bc24e",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797616968,
-        "narHash": "sha256-pv6XUMHcBT2kuCpkmNAsArwMfWVDijc7woXOC/LqjFI=",
+        "lastModified": 1797808816,
+        "narHash": "sha256-vJFigjmXHH8iHNqF5rExgZeRZktXNgyxaGLo+jFnY28=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
+        "rev": "1fbe61b5b2777efca71359c92e61e1a638760997",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1797892221,
+        "narHash": "sha256-prwHy0C0QfNuCFloU3kYw4FWSNToAoMHHJ2wrAoMJSw=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "d2459b10f99a84d4807eb2be29a0bb2ff2330323",
         "type": "github"
       },
       "original": {
@@ -37,7 +91,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_2": {
+    "nixpkgs_3": {
       "locked": {
         "lastModified": 1796961681,
         "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
@@ -55,27 +109,28 @@
     },
     "root": {
       "inputs": {
+        "anki-fork-flake": "anki-fork-flake",
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs",
+        "nixpkgs": "nixpkgs_2",
         "subminer-flake": "subminer-flake"
       }
     },
     "subminer-flake": {
       "inputs": {
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs_3"
       },
       "locked": {
         "lastModified": 1797109015,
         "narHash": "sha256-85RuPILeaDcRiBY1tgnnNoBsEpkVOEDmOyZJydWhDmc=",
-        "owner": "RuberDuck9",
-        "repo": "subminer-flake",
+        "ref": "refs/heads/main",
         "rev": "dc21dc069e126884c0dab010bbb3d4fa89717ee9",
-        "type": "github"
+        "revCount": 11,
+        "type": "git",
+        "url": "ssh://git@github.com/RuberDuck9/subminer-flake"
       },
       "original": {
-        "owner": "RuberDuck9",
-        "repo": "subminer-flake",
-        "type": "github"
+        "type": "git",
+        "url": "ssh://git@github.com/RuberDuck9/subminer-flake"
       }
     }
   },

@@ -43,8 +43,7 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │       ├── FreeCAD
 │       │   └── FreeCAD.conf
 │       ├── btop
-│       │   ├── btop.conf
-│       │   └── themes
+│       │   └── btop.conf
 │       ├── dunst
 │       │   └── dunstrc
 │       ├── easyeffects
@@ -163,5 +162,5 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │           └── luke.nix
 └── readme_template.md
 
-41 directories, 86 files
+40 directories, 86 files
 ```
