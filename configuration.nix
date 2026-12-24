@@ -1,4 +1,4 @@
-{ ... }: {
+{ machine, ... }: {
 
  imports = [ 
     ./hardware-configuration.nix
@@ -10,6 +10,7 @@
     ./modules/system/fonts.nix
     ./modules/system/locale.nix
     ./modules/system/steam.nix
+    ./modules/system/tz-${machine}.nix
   ];
 
   boot.loader.grub = {

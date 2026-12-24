@@ -185,11 +185,13 @@ My dotfiles for NixOS, built around Hyprland and Tokyo Night.
 │       │   ├── input.nix
 │       │   └── power.nix
 │       ├── steam.nix
+│       ├── tz-desktop.nix
+│       ├── tz-laptop.nix
 │       └── users
 │           ├── default.nix
 │           ├── guest.nix
 │           └── luke.nix
 └── readme_template.md
 
-44 directories, 111 files
+44 directories, 113 files
 ```
