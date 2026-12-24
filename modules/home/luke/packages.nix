@@ -47,6 +47,7 @@
 
   programs.librewolf = {
     enable = true;
+    package = pkgs.librewolf-bin;
     languagePacks = [ "ja" ];
     policies.RequestedLocales = [ "ja" "en-US" ];
     settings = {
