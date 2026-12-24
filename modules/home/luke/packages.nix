@@ -48,9 +48,11 @@
   programs.librewolf = {
     enable = true;
     languagePacks = [ "ja" ];
+    policies.RequestedLocales = [ "ja" "en-US" ];
     settings = {
-      "intl.locale.requested" = "ja";
-      "intl.accept_langues" = "ja,en-US,en";
+      "intl.accept_languages" = "ja,en-US,en";
+      "privacy.spoof_english" = 1;
+      "javascript.use_us_english_locale" = false;
     };
   };
 

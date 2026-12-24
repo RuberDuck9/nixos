@@ -3,7 +3,7 @@
   programs.bash = {
     enable = true;
     shellAliases = {
-      nrs = "sudo nixos-rebuild switch --flake ~/.dotfiles";
+      nrs = "sudo nixos-rebuild switch --flake ~/.dotfiles#desktop";
       nurs = "mkrdme && 
               nix flake update && 
               nrs";
