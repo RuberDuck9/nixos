@@ -1,6 +1,7 @@
 hl.on("hyprland.start", function () 
   hl.exec_cmd("wayle panel start")
   hl.exec_cmd("awww-daemon")
+  hl.exec_cmd("awww clear 28283b")
   hl.exec_cmd("sleep 0.5 && awww clear 24283b")
   hl.exec_cmd("dunst")
   hl.exec_cmd("hyprctl setcursor Adwaita 24")
